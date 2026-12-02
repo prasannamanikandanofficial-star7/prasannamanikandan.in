@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prasanna</title>
+  <style>
+    :root { --bg:#f6f7f9; --text:#1b1f24; --muted:#5b6470; --line:#d9dde3; --accent:#2a5bd7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#14171b; --text:#eceff3; --muted:#9aa4b1; --line:#2b3138; --accent:#7ea2ff; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding:32px 20px; }
+    main { max-width:560px; margin:0 auto; text-align:center; }
+    h1 { font-size:2.4rem; margin:0 0 8px; }
+    .status { display:inline-block; border:1px solid var(--line); border-radius:999px;
+      padding:6px 14px; color:var(--muted); font-size:.9rem; margin-bottom:28px; }
+    nav { display:flex; flex-direction:column; gap:12px; margin-bottom:40px; }
+    nav a { display:block; padding:14px 18px; border:1px solid var(--line); border-radius:10px;
+      color:var(--text); text-decoration:none; font-weight:500; }
+    nav a:hover, nav a:focus-visible { border-color:var(--accent); color:var(--accent); outline:none; }
+    section { margin-bottom:36px; }
+    h2 { font-size:1.2rem; margin:0 0 12px; }
+    iframe { width:100%; border:0; border-radius:10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>I am Prasanna</h1>
+    <div class="status">This page is in progress. Please check back soon.</div>
+
+    <nav>
+      <!-- Replace each "#" with your profile link -->
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">YouTube</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+
+    <!-- ===== EMBEDS: remove the comment markers around each block once you have the link ===== -->
+
+    <!-- YouTube: replace VIDEO_ID (the part after v= in the video URL)
+    <section>
+      <h2>YouTube</h2>
+      <iframe height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video" allowfullscreen></iframe>
+    </section>
+    -->
+
+    <!-- Instagram: replace POST_URL with a post link, e.g. https://www.instagram.com/p/XXXXXXXX/
+    <section>
+      <h2>Instagram</h2>
+      <blockquote class="instagram-media" data-instgrm-permalink="POST_URL" data-instgrm-version="14" style="margin:0 auto;max-width:540px;width:100%;"></blockquote>
+      <script async src="https://www.instagram.com/embed.js"></script>
+    </section>
+    -->
+
+    <!-- LinkedIn: use "Embed this post" on a post and paste the iframe src below
+    <section>
+      <h2>LinkedIn</h2>
+      <iframe height="500" src="LINKEDIN_EMBED_URL" title="LinkedIn post" allowfullscreen></iframe>
+    </section>
+    -->
+  </main>
+</body>
+</html>
