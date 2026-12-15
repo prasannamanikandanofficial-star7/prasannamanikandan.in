@@ -20,8 +20,11 @@ h1{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:56px;line-h
 h1 .green{color:#00e67a;display:block}
 .desc{color:#b9b9cc;font-size:15px;line-height:1.7;margin-top:22px;max-width:460px}
 .photo-wrap{width:320px;height:320px;margin:0 auto;position:relative}
-.photo-ring{width:100%;height:100%;border-radius:50%;border:2px dashed #00e67a;padding:10px}
-.photo-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.photo-rotor{position:absolute;inset:0;border-radius:50%;border:3px dashed #00e67a;animation:spin 16s linear infinite;box-shadow:0 0 30px rgba(0,230,122,.25)}
+.photo-rotor2{position:absolute;inset:-9px;border-radius:50%;border:1px dashed rgba(0,230,122,.35);animation:spin 30s linear infinite reverse}
+.photo-inner{position:absolute;inset:14px;border-radius:50%;overflow:hidden}
+.photo-inner img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:10px 0 56px;border-top:1px solid rgba(255,255,255,.06)}
 .stat{display:flex;gap:10px;align-items:flex-start}
 .stat b{font-size:38px;line-height:1;font-family:ui-monospace,Menlo,monospace}
@@ -35,7 +38,7 @@ h1 .green{color:#00e67a;display:block}
 .edu-card .meta{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#9a9ab0;margin-top:6px}
 .edu-card .score{color:#00e67a;font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;margin-top:10px}
 .edu-card p{color:#9a9ab0;font-size:12px;line-height:1.6;margin-top:18px}
-.profile-box{max-width:720px;margin:0 auto;border:1px solid #2a2740;border-radius:14px;padding:28px;background:#171526;color:#c9c9da;font-size:15px;line-height:1.8;text-align:center}
+.profile-box{max-width:720px;margin:0 auto;border:1px solid #2a2740;border-radius:14px;padding:28px;background:#171526;color:#c9c9da;font-size:15px;line-height:1.8;text-align:center}.company-list{display:flex;flex-direction:column;gap:10px;text-align:left}.company-note{color:#9a9ab0;font-size:13px;text-align:center;margin-bottom:14px}.company-link{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border:1px solid #2a2740;border-radius:12px;background:#12101e;color:#fff;text-decoration:none}.company-link:hover{border-color:#00e67a}.company-link b{font-size:15px}.company-link .domain{color:#00e67a;font-family:ui-monospace,Menlo,monospace;font-size:13px;white-space:nowrap}
 .contact{max-width:640px;margin:40px auto 0;border:1px solid #2a2740;border-radius:18px;padding:28px;background:#171526}
 .contact h2{margin-bottom:8px}
 .contact p{color:#9a9ab0;font-size:14px;text-align:center}
@@ -59,7 +62,7 @@ textarea{min-height:120px;resize:vertical}
 <h1>Hello I'm<span class="green">Prasanna</span><span class="green">Manikandan</span></h1>
 <p class="desc">Building in data, creating in music. Computer Science Engineering graduate working on scalable infrastructure and end-to-end data and cloud analytics.</p>
 </div>
-<div class="photo-wrap"><div class="photo-ring"><img src="profile.jpg" onerror="this.onerror=null;this.src='assets/profile.jpg'" alt="Prasanna Manikandan"></div></div>
+<div class="photo-wrap"><div class="photo-rotor"></div><div class="photo-rotor2"></div><div class="photo-inner"><img src="profile.jpg" onerror="this.onerror=null;this.src='assets/profile.jpg'" alt="Prasanna Manikandan"></div></div>
 </div>
 
 <div class="stats">
@@ -79,7 +82,7 @@ textarea{min-height:120px;resize:vertical}
 
 <div class="section" id="profile">
 <h2>ShortProfile</h2>
-<div class="profile-box">Senior Data Engineer with 6 years of work experience and 2 years of business experience. 6 projects worked GAP Clothing INC., California Dairies Inc, Tesco UK, drcare247.com, customlens.ai/, fiserv.com/ .</div>
+<div class="profile-box"><div class="company-note">Companies I have worked with — tap to visit</div><div class="company-list"><a class="company-link" href="https://www.tesco.com" target="_blank" rel="noopener"><b>Tesco</b><span class="domain">tesco.com ↗</span></a><a class="company-link" href="https://www.californiadairies.com" target="_blank" rel="noopener"><b>California Dairies</b><span class="domain">californiadairies.com ↗</span></a><a class="company-link" href="https://www.gapinc.com" target="_blank" rel="noopener"><b>GAP Inc.</b><span class="domain">gapinc.com ↗</span></a><a class="company-link" href="https://drcare247.com" target="_blank" rel="noopener"><b>DrCare247</b><span class="domain">drcare247.com ↗</span></a><a class="company-link" href="https://customlens.ai" target="_blank" rel="noopener"><b>CustomLensAI</b><span class="domain">customlens.ai ↗</span></a><a class="company-link" href="https://www.fiserv.com" target="_blank" rel="noopener"><b>Fiserv</b><span class="domain">fiserv.com ↗</span></a></div></div>
 </div>
 
 <div class="contact" id="contact">
