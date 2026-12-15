@@ -5,78 +5,86 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Prasanna Manikandan — Senior Data Engineer</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-body{background:#fafafa;color:#111;padding:24px 16px 60px}
-.wrap{max-width:820px;margin:0 auto}
-header{text-align:center;padding:20px 0 8px}
-.avatar{width:150px;height:150px;border-radius:50%;margin:0 auto 16px;overflow:hidden;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);padding:4px}
-.avatar-inner{width:100%;height:100%;border-radius:50%;background:#eee;overflow:hidden}
-.avatar-inner img{width:100%;height:100%;object-fit:cover;display:block}
-h1{font-size:32px;line-height:1.1}
-.role{color:#111;margin-top:8px;font-size:19px;font-weight:700}
-.tag{color:#666;margin-top:6px;font-size:14px}
-.tabs{display:flex;gap:10px;justify-content:center;margin:24px 0}
-.tab{border:0;padding:12px 26px;border-radius:999px;font-size:16px;font-weight:700;cursor:pointer;background:#ececec}
-.tab.active{background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045);color:#fff}
-h2{font-size:22px;margin:10px 0 18px;text-align:center}
-.pens-banner{width:100%;border-radius:18px;display:block;margin:0 0 18px;object-fit:cover;max-height:220px}
-.pen-list{display:flex;flex-direction:column;gap:14px}
-.pen{display:flex;align-items:stretch;filter:drop-shadow(0 4px 12px rgba(0,0,0,.06));min-height:68px}
-.pen-cap{flex:0 0 44%;padding:16px 16px;text-align:left;color:#fff;font-weight:800;font-size:16px;line-height:1.2;border-radius:16px 0 0 16px;display:flex;align-items:center}
-.pen-body{background:#fff;border:1px solid #eee;border-left:0;padding:14px 14px;text-align:left;color:#555;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:1}
-.pen-tip{width:0;height:0;border-top:14px solid transparent;border-bottom:14px solid transparent;border-left:18px solid #ddd;align-self:center;flex-shrink:0}
-.pen.featured{transform:scale(1.03);filter:drop-shadow(0 12px 24px rgba(131,58,180,.28))}
-.pen.featured .pen-cap{font-size:18px}
-.badge{display:inline-block;font-size:11px;background:#111;color:#fff;padding:4px 10px;border-radius:999px;font-weight:800;letter-spacing:.04em;white-space:nowrap}
-.card{background:#fff;border:1px solid #eee;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 4px 18px rgba(0,0,0,.04)}
-label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
-input,textarea{width:100%;padding:13px 14px;border:1px solid #ddd;border-radius:12px;font-size:16px;outline:none}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#12101e;color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:0 16px 60px;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:44px 44px}
+.wrap{max-width:980px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.02em}
+.logo span{color:#00e67a}
+.nav-links{display:flex;gap:26px;font-size:14px}
+.nav-links a{color:#cfcfe0;text-decoration:none}
+.nav-links a:hover{color:#00e67a}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:44px 0 52px}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:#e8e8f0;letter-spacing:.02em}
+h1{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:56px;line-height:.98;margin-top:12px;letter-spacing:-.03em}
+h1 .green{color:#00e67a;display:block}
+.desc{color:#b9b9cc;font-size:15px;line-height:1.7;margin-top:22px;max-width:460px}
+.photo-wrap{width:320px;height:320px;margin:0 auto;position:relative}
+.photo-ring{width:100%;height:100%;border-radius:50%;border:2px dashed #00e67a;padding:10px}
+.photo-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:10px 0 56px;border-top:1px solid rgba(255,255,255,.06)}
+.stat{display:flex;gap:10px;align-items:flex-start}
+.stat b{font-size:38px;line-height:1;font-family:ui-monospace,Menlo,monospace}
+.stat span{font-size:12px;color:#b9b9cc;line-height:1.4;padding-top:8px}
+.section{padding:20px 0}
+.section h2{font-family:ui-monospace,Menlo,monospace;font-size:32px;text-align:center;margin-bottom:28px}
+.section h2::before{content:"";display:inline-block}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:0 auto}
+.edu-card{border:1px solid #2a2740;border-radius:14px;padding:22px;background:#171526}
+.edu-card h3{font-size:14px;line-height:1.5}
+.edu-card .meta{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#9a9ab0;margin-top:6px}
+.edu-card .score{color:#00e67a;font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;margin-top:10px}
+.edu-card p{color:#9a9ab0;font-size:12px;line-height:1.6;margin-top:18px}
+.profile-box{max-width:720px;margin:0 auto;border:1px solid #2a2740;border-radius:14px;padding:28px;background:#171526;color:#c9c9da;font-size:15px;line-height:1.8;text-align:center}
+.contact{max-width:640px;margin:40px auto 0;border:1px solid #2a2740;border-radius:18px;padding:28px;background:#171526}
+.contact h2{margin-bottom:8px}
+.contact p{color:#9a9ab0;font-size:14px;text-align:center}
+label{display:block;font-size:13px;font-weight:600;margin:16px 0 6px;color:#e8e8f0}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #2a2740;border-radius:12px;font-size:15px;outline:none;background:#12101e;color:#fff}
 textarea{min-height:120px;resize:vertical}
-.btn{width:100%;margin-top:16px;border:0;padding:14px;border-radius:999px;color:#fff;font-size:16px;font-weight:800;cursor:pointer;background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045)}
+.btn{width:100%;margin-top:18px;border:0;padding:14px;border-radius:999px;color:#04120a;background:#00e67a;font-size:15px;font-weight:800;cursor:pointer}
 .email{text-align:center;margin-top:14px;font-size:14px}
-.email a{color:#833ab4;text-decoration:none;font-weight:600}
-.footer{text-align:center;color:#999;font-size:12px;margin-top:28px}
-@media(max-width:480px){.pen-cap{flex-basis:50%;font-size:15px}.pen.featured .pen-cap{font-size:16px}}
+.email a{color:#00e67a;text-decoration:none;font-weight:600}
+.footer{text-align:center;color:#777;font-size:12px;margin-top:36px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:left}.photo-wrap{width:260px;height:260px}h1{font-size:44px}.stats{grid-template-columns:1fr 1fr}.edu-grid{grid-template-columns:1fr}.nav-links{gap:14px;font-size:13px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-<div class="avatar"><div class="avatar-inner"><img src="profile.jpg" onerror="this.onerror=null;this.src='assets/profile.jpg'" alt=""></div></div>
-<h1>Prasanna Manikandan</h1>
-<div class="role">Senior Data Engineer</div>
-<div class="tag">Building in data, creating in music.</div>
-</header>
-<div class="tabs">
-<button class="tab active" id="btnPro" onclick="show('pro')">Professional</button>
-<button class="tab" id="btnPer" onclick="show('per')">Personal</button>
+<nav><div class="logo">Prasanna <span>.</span></div><div class="nav-links"><a href="#education">Education</a><a href="#profile">Short Profile</a><a href="#contact">Contact</a></div></nav>
+
+<div class="hero">
+<div>
+<div class="eyebrow">Senior Data Engineer</div>
+<h1>Hello I'm<span class="green">Prasanna</span><span class="green">Manikandan</span></h1>
+<p class="desc">Building in data, creating in music. Computer Science Engineering graduate working on scalable infrastructure and end-to-end data and cloud analytics.</p>
 </div>
-<div id="pro">
-<h2>Collaborated with top brands like</h2>
-<img class="pens-banner" src="pens.jpg" onerror="this.onerror=null;this.src='assets/pens.jpg'" alt="">
-<div class="pen-list">
-<div class="pen featured"><div class="pen-cap" style="background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)">Accenture</div><div class="pen-body"><span>Coimbatore</span><span class="badge">CURRENT</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#1f3a5f">Sopra Steria</div><div class="pen-body"><span>Chennai</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#0f766e">Genix Technologies</div><div class="pen-body"><span>Chennai</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#b45309">BloomfieldX Analytics</div><div class="pen-body"><span>Thanjavur</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#7c3aed">Fiserv</div><div class="pen-body"><span>Bengaluru</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#334155">Extramarks</div><div class="pen-body"><span>Bengaluru</span></div><div class="pen-tip"></div></div>
+<div class="photo-wrap"><div class="photo-ring"><img src="profile.jpg" onerror="this.onerror=null;this.src='assets/profile.jpg'" alt="Prasanna Manikandan"></div></div>
 </div>
+
+<div class="stats">
+<div class="stat"><b>29</b><span>Age</span></div>
+<div class="stat"><b>6</b><span>Years of<br>experience</span></div>
+<div class="stat"><b>6</b><span>Projects worked<br>on</span></div>
+<div class="stat"><b>2</b><span>Years Business<br>experience</span></div>
 </div>
-<div id="per" style="display:none">
-<h2>Beyond work</h2>
-<img class="pens-banner" src="pens.jpg" onerror="this.onerror=null;this.src='assets/pens.jpg'" alt="">
-<div class="pen-list">
-<div class="pen"><div class="pen-cap" style="background:#833ab4">Music Direction</div><div class="pen-body"><span>Sound &amp; story</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#db2777">Writing Lyrics</div><div class="pen-body"><span>Tamil &amp; English</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#ea580c">Content Creation</div><div class="pen-body"><span>Reels &amp; shorts</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#059669">Productivity Planning</div><div class="pen-body"><span>Systems for focus</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#2563eb">Dancing</div><div class="pen-body"><span>Rhythm &amp; energy</span></div><div class="pen-tip"></div></div>
-<div class="pen"><div class="pen-cap" style="background:#475569">Journaling</div><div class="pen-body"><span>Clarity, daily</span></div><div class="pen-tip"></div></div>
+
+<div class="section" id="education">
+<h2>Education</h2>
+<div class="edu-grid">
+<div class="edu-card"><h3>12th — Computer Science</h3><div class="score">200 / 200</div><p>Peak academic score in Computer Science.</p></div>
+<div class="edu-card"><h3>Bachelor in Computer Science Engineering</h3><div class="score">Sona College</div><p>Computer Science Engineering graduate focused on data, cloud and analytics.</p></div>
 </div>
 </div>
-<div class="card">
-<h2 style="margin:0">Get in touch</h2>
+
+<div class="section" id="profile">
+<h2>Short Profile</h2>
+<div class="profile-box">Senior Data Engineer with 6 years of work experience and 2 years of business experience. 6 projects worked on. Excellence is my key, money is my byproduct. Building in data, creating in music — lyrics, music direction and content creation alongside data engineering.</div>
+</div>
+
+<div class="contact" id="contact">
+<h2 style="text-align:center">Contact</h2>
+<p>Get in touch</p>
 <form onsubmit="sendMail(event)">
 <label>Your Name</label>
 <input id="name" required placeholder="Your name">
@@ -86,10 +94,10 @@ textarea{min-height:120px;resize:vertical}
 </form>
 <div class="email"><a href="mailto:prasannamanikandan@gmail.com">prasannamanikandan@gmail.com</a></div>
 </div>
+
 <div class="footer">© Prasanna Manikandan</div>
 </div>
 <script>
-function show(w){document.getElementById('pro').style.display=w==='pro'?'block':'none';document.getElementById('per').style.display=w==='per'?'block':'none';document.getElementById('btnPro').classList.toggle('active',w==='pro');document.getElementById('btnPer').classList.toggle('active',w==='per');}
 function sendMail(e){e.preventDefault();var n=document.getElementById('name').value.trim();var m=document.getElementById('msg').value.trim();var s=encodeURIComponent('New message from '+n+' via website');var b=encodeURIComponent(m+'\n\n— '+n);window.location.href='mailto:prasannamanikandan@gmail.com?subject='+s+'&body='+b;}
 </script>
 </body>
